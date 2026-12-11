@@ -41,6 +41,9 @@ configured private checkout tracking its ledger. Never enable it against this pu
 - Payslip, invoice and receipt imports; Spanish IRPF and quarterly tax estimates.
 - Optional notifications via an installed Hermes CLI. Nothing sends until invoked or scheduled.
 
+To add PDF attachments to a private agent connector, see the
+[Executor integration guide](integrations/executor/README.md).
+
 The tax helpers are estimates for review, not filing software. The PDF parsers depend on
 statement layouts and may need adaptation for your providers. Example employer/client aliases
 in `fin/renta/payslips.py` and `fin/renta/invoices.py` should be adapted to your ledger.
